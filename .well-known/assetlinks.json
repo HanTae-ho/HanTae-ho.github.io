@@ -5,7 +5,7 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "app.oneul.step",
+      "package_name": "io.github.hantae_ho.twa",
       "sha256_cert_fingerprints": [
         "19:53:AF:BF:D5:49:25:94:F8:07:99:1D:0E:5C:D3:4B:2A:B7:81:E5:6B:A4:61:1E:C3:4D:FE:A1:24:2D:88:29"
       ]
