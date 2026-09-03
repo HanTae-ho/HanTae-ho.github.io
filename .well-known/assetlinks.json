@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.oneul.step",
+      "sha256_cert_fingerprints": [
+        "여기에 실제 SHA-256 인증서 값"
+      ]
+    }
+  }
+]
