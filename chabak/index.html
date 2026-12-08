@@ -202,7 +202,7 @@ const kMap=(n,la,lo)=>'https://map.kakao.com/link/map/'+encodeURIComponent(n)+',
 const kSearch=q=>'https://map.kakao.com/link/search/'+encodeURIComponent(q);
 const naviQ=s=>{const a=(s.ad||'').replace(/\(.*?\)/g,'').trim();return /\d/.test(a)?a:s.n;};
 const cpBtn=(t,label,pri)=>'<button class="btn'+(pri?' p':'')+'" data-copy="'+esc(t)+'">'+(label||'카카오내비용 복사')+'</button>';
-const KAKAO_JS_KEY=''; // 카카오 개발자 사이트에서 받은 JavaScript 키를 넣습니다
+const KAKAO_JS_KEY='a5863b957878db3cef112e6c0e59d600'; // 카카오 개발자 사이트에서 받은 JavaScript 키를 넣습니다
 function kakaoReady(){try{if(!KAKAO_JS_KEY||!window.Kakao)return false;if(!Kakao.isInitialized())Kakao.init(KAKAO_JS_KEY);return Kakao.isInitialized();}catch(e){return false}}
 const naviBtn=(n,la,lo,t,pri)=>'<button class="btn'+(pri?' p':'')+'" data-navi="'+esc(n)+'" data-lat="'+la+'" data-lng="'+lo+'" data-copy="'+esc(t)+'">카카오내비 안내</button>';
 const nSearch=q=>'https://map.naver.com/p/search/'+encodeURIComponent(q);
