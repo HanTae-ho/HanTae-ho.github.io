@@ -10,5 +10,20 @@
         "19:53:AF:BF:D5:49:25:94:F8:07:99:1D:0E:5C:D3:4B:2A:B7:81:E5:6B:A4:61:1E:C3:4D:FE:A1:24:2D:88:29"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.hantae_ho.chabak",
+      "sha256_cert_fingerprints": [
+        "28:E4:36:A4:7D:1A:33:37:73:54:34:E1:2D:AD:27:DE:93:C9:43:FB:E7:AF:18:67:35:D9:02:8F:18:F3:21:87",
+        "AD:73:A7:E4:77:C6:06:5A:14:24:3A:FF:E9:71:A4:21:08:F5:E6:39:57:18:22:1F:28:62:B4:DA:A7:77:27:FE",
+        "FA:63:19:DA:C8:1B:24:7C:15:41:7A:6C:1A:FA:89:DA:F7:A8:57:D7:52:59:46:97:AA:0E:90:3C:AB:09:59:1A",
+        "DB:50:CF:20:36:02:A1:A8:CA:76:6D:74:C5:5E:FA:1A:16:18:1E:A7:5F:E7:F2:93:F9:B8:76:9B:DE:61:47:9A"
+      ]
+    }
   }
 ]
